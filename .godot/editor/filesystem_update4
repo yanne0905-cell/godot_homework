@@ -1,0 +1,6 @@
+res://scripts/animated_sprite_2d.tscn
+res://scenes/game.tscn
+res://scenes/player_backup_before_sync.tscn
+res://scenes/area_2d.tscn
+res://scenes/finish_zone.gd
+res://scripts/player.gd
